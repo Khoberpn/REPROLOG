@@ -1,0 +1,113 @@
+/* Responsive Layout Adjustments */
+
+@media (max-width: 1024px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid-3 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .app-sidebar {
+        position: fixed;
+        left: -100%;
+        transition: left 0.25s ease-in-out;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .app-sidebar.drawer-open {
+        left: 0;
+    }
+
+    .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(15, 23, 42, 0.5);
+        z-index: 35;
+        display: none;
+    }
+
+    .sidebar-overlay.active {
+        display: block;
+    }
+
+    .mobile-nav-toggle {
+        display: flex;
+    }
+
+    .app-header {
+        padding: 0 16px;
+    }
+
+    .app-body {
+        padding: 16px;
+    }
+
+    .form-grid-2,
+    .form-grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .dynamic-row,
+    .dynamic-row.metric-row,
+    .dynamic-row.config-row {
+        grid-template-columns: 1fr;
+        background: #F8FAF9;
+        padding: 12px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border-color);
+        gap: 6px;
+    }
+
+    .btn-remove-row {
+        width: 100%;
+        margin-top: 4px;
+    }
+
+    .property-list {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .property-label {
+        font-weight: 600;
+        color: var(--text-secondary);
+        font-size: 11.5px;
+        text-transform: uppercase;
+    }
+
+    .property-value {
+        margin-bottom: 8px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .page-title {
+        font-size: 18px;
+    }
+
+    .chain-node {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .node-hashes {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+}

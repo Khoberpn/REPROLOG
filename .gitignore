@@ -1,0 +1,24 @@
+# Storage & Database files
+storage/*.sqlite
+storage/*.sqlite3
+storage/*.db
+storage/*.log
+!storage/.gitkeep
+
+# Environment & local overrides
+.env
+config/local.php
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# PHP built-in server temp
+*.tmp
